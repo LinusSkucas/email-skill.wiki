@@ -1,3 +1,3 @@
 # Email Skill
 
-Right now, this wiki is being used to house TODOS and tutorials for using the email skill.
+The configuration page will show how to configure the skill.
