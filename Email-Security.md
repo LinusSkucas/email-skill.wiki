@@ -28,6 +28,5 @@ Make sure to check that what you are adding fits in with the rest of the file (i
                 }
         }
 
-Make sure to check that what you are adding fits in with the rest of the file (is valid json)!
 
 You now should be done!
