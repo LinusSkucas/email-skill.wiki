@@ -9,7 +9,7 @@ This will teach you how to add your email so that you do not have to use [home.m
 _NOTE: This is for technical users._
 
 1. `ssh` into your mycroft/picroft or open a terminal in Linux.
-2. Next `cd ~/.mycroft`. 
+2. Next `cd /home/mycroft/.mycroft/` (or `cd ~/.mycroft/` if you're on the Linux install.) 
 3. If `mycroft.conf` exists, add the following replacing the placeholder values with your own values:
 
         "email_login": {
