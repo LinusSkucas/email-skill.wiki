@@ -12,7 +12,7 @@ _NOTE: This is for technical users._
 
         "email_login": {
             "email": "your@email.here",
-            "password": "Passw0rd"
+            "password": "Passw0rd",
             "server": "my.server.com",
             "port": 993,
             "folder": "inbox"
