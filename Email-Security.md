@@ -1,5 +1,5 @@
 # Email Security
-While it is easier to use [home.mycroft.ai](https://home.mycroft.ai) to set your email username and password, some people would like to be able to not enter their email and password on [home.mycroft.ai](https://home.mycroft.ai) as they see this as being less secure.
+While it is easier to use [home.mycroft.ai](https://home.mycroft.ai) to set your email username and password, some people would like to be able to not enter their email and password on [home.mycroft.ai](https://home.mycroft.ai) as they see this as being less secure. To do this, you will use the [Mycroft config file.](https://mycroft.ai/documentation/mycroft-conf/)
 
 ## Tutorial:
 This will teach you how to add your email so that you do not have to use [home.mycroft.ai](https://home.mycroft.ai) to configure the skill with your email and password.
