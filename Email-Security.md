@@ -6,31 +6,23 @@ This will teach you how to add your email so that you do not have to use [home.m
 
 _NOTE: This is for technical users._
 
-1. `ssh` into your mycroft/picroft or open a terminal in Linux.
-2. Next `cd /home/mycroft/.mycroft/` (or `cd ~/.mycroft/` if you're on the Linux install.) 
-3. If `mycroft.conf` exists, add the following replacing the placeholder values with your own values:
 
-        "email_login": {
-            "email": "your@email.here",
-            "password": "Passw0rd",
-            "server": "my.server.com",
-            "port": 993,
-            "folder": "inbox"
-        }
+`ssh` into your mycroft/picroft or open a terminal in Linux.
 
-Make sure to check that what you are adding fits in with the rest of the file (is valid json)!
+Next cd `~/.mycroft`
 
-4. If `mycroft.conf` doesn't exists, create the file, and add the following replacing the placeholder values with your own values:
+If the directory `email-skill` does not exist, create it!
 
-        {
-                "email_login": {
-                    "email": "your@email.here",
-                    "password": "Passw0rd",
-                    "server": "my.server.com",
-                    "port": 993,
-                    "folder": "inbox"
-                }
-        }
+> ⚠️ Note: The `email-skill` directory may also be called `email-skill.linuss1` or something close to that name. Just use that directory for when `email-skill` is referred to.
 
+Inside the `email-skill` directory, if `email_conf.yml` does not exist, create it!
+
+Delete the contents of `email_conf.yml` (if any). Then add the following, substituting the values with your own:
+```yaml
+username: your_amazing_username_to_the_email_server
+password: your_pa$$w0rd
+server_address: email.you.io
+port: 1234
+```
 
 You now should be done!
