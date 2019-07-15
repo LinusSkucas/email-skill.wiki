@@ -17,11 +17,11 @@ If the directory `email-skill` does not exist, create it!
 
 Inside the `email-skill` directory, if `email_conf.yml` does not exist, create it!
 
-Delete the contents of `email_conf.yml` (if any). Then add the following, substituting the values with your own:
+Delete the contents of `email_conf.yml` (if any). Then add the following, substituting the values with your own (putting everything in quotes except the port):
 ```yaml
-username: your_amazing_username_to_the_email_server
-password: your_pa$$w0rd
-server_address: email.you.io
+username: "your_amazing_username_to_the_email_server"
+password: "your_pa$$w0rd"
+server_address: "email.you.io"
 port: 1234
 ```
 
