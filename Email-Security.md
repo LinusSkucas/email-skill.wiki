@@ -21,6 +21,7 @@ Delete the contents of `email_conf.yml` (if any). Then add the following, substi
 ```yaml
 username: "your_amazing_username_to_the_email_server"
 password: "your_pa$$w0rd"
+folder: "folder_name: Usually Inbox"
 server_address: "email.you.io"
 port: 1234
 ```
