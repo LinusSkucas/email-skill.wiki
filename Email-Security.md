@@ -9,7 +9,7 @@ _NOTE: This is for technical users._
 
 `ssh` into your mycroft/picroft or open a terminal in Linux.
 
-Next cd `~/.mycroft`
+Next `cd ~/.config/mycroft/email-skill`
 
 If the directory `email-skill` does not exist, create it!
 
